@@ -51,6 +51,22 @@ De nombreux professionnels de la région me font confiance. J’ai déjà pu int
         </p>
       </div>
     </div>
+  <div class="md:col-6 lg:col-4 mb-14">
+      <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center">
+          <a href=https://www.kinealpes.fr>
+            <h4 class="mb-3">
+            Cabinet Kinéalpes
+            </h4>
+          </a>
+        <p class="mb-4">
+          Je souhaite partager mon expérience très positive avec la société Bricole et Rafistole, à Brié-et-Angonnes. Monsieur SYLLA a su réparer deux appareils professionnels assez coûteux, avec une solution à la fois rapide et efficace. L’intervention a été sérieuse, le diagnostic clair et la réparation a été privilégiée plutôt que le remplacement. Le tout avec des explications simples et des tarifs transparents. <br><br>
+          Je recommande sans hésiter cette société pour son professionnalisme et son efficacité. Même efficacité avec notre four micro-ondes. 
+          <p style="text-align: right;">
+            Kinéalpes
+          </p>
+        </p>
+      </div>
+    </div>
     <div class="md:col-6 lg:col-4 mb-14">
       <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center">
         <h4 class="mb-3">
