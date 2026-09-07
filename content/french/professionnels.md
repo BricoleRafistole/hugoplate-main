@@ -42,9 +42,9 @@ De nombreux professionnels de la région me font confiance. J’ai déjà pu int
             </h4>
           </a>
         <p class="mb-4">
-          "Nous avons fait appel à Valentin SYLLA pour une intervention complexe à l’hôtel Les Trois Roses suite à une surtension ayant endommagé nos systèmes de climatisation.<br><br>
+          Nous avons fait appel à Valentin SYLLA pour une intervention complexe à l’hôtel Les Trois Roses suite à une surtension ayant endommagé nos systèmes de climatisation.<br><br>
           Non seulement Monsieur SYLLA a su identifier avec précision l'origine de la panne, mais il a fait preuve d'une ténacité remarquable en recherchant et en commandant des composants électroniques devenus introuvables dans les réseaux de vente classiques. Grâce à son expertise technique et son travail minutieux de réparation sur les unités centrales et les cartes électroniques, tout est parfaitement opérationnel.<br><br>
-          Nous tenons à saluer son professionnalisme, son efficacité et son engagement total pour trouver une solution là où d'autres auraient baissé les bras. Nous recommandons vivement ses services."
+          Nous tenons à saluer son professionnalisme, son efficacité et son engagement total pour trouver une solution là où d'autres auraient baissé les bras. Nous recommandons vivement ses services.
           <p style="text-align: right;">
             Pierre ARTAZ
           </p>
@@ -70,11 +70,26 @@ De nombreux professionnels de la région me font confiance. J’ai déjà pu int
     <div class="md:col-6 lg:col-4 mb-14">
       <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center">
         <h4 class="mb-3">
+          Cabinet dentaire
+        </h4>
+        <p class="mb-4">
+          J'ai fait plusieurs fois appel à Valentin pour diverses réparations et suis entièrement satisfaite de son travail. 
+          Valentin met à notre service son expertise et sa compétence pour prolonger la vie de nos appareils et machines en tout genre. Il est un allié contre l'obsolescence programmée et de fait, un contact précieux pour moi.<br><br>
+          Je le recommande régulièrement et en toute confiance.
+          <p style="text-align: right;">
+            Dr MORO
+          </p>
+        </p>
+      </div>
+    </div>
+    <div class="md:col-6 lg:col-4 mb-14">
+      <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center">
+        <h4 class="mb-3">
           Bergerie des Puis
         </h4>
         <p class="mb-4">
-          “J’ai fait appel à Valentin pour un problème électronique sur mon tracteur. Après un état des lieux et une concertation claire, Valentin a réalisé un travail soigné en toute autonomie malgrès des conditions de travail pas idéales.<br><br>
-          Résultat les brebis ont pu manger le soir même. Encore merci !"
+          J’ai fait appel à Valentin pour un problème électronique sur mon tracteur. Après un état des lieux et une concertation claire, Valentin a réalisé un travail soigné en toute autonomie malgrès des conditions de travail pas idéales.<br><br>
+          Résultat les brebis ont pu manger le soir même. Encore merci !
           <p style="text-align: right;">
             Rémy BOLLIET
           </p>
